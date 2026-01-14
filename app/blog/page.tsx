@@ -8,51 +8,51 @@ export default function BlogPage() {
     {
       id: 1,
       slug: "healthy-meal-prep",
-      title: "10 Healthy Meal Prep Tips for Busy Professionals",
-      excerpt: "Learn how to efficiently prepare nutritious meals for the entire week, even with a busy schedule.",
-      category: "Meal Prep",
-      readTime: "5 min read",
-      date: "May 2, 2023",
+      title: "10 Conseils de Préparation de Repas Sains pour Professionnels Occupés",
+      excerpt: "Apprenez à préparer efficacement des repas nutritifs pour toute la semaine, même avec un emploi du temps chargé.",
+      category: "Préparation de Repas",
+      readTime: "5 min de lecture",
+      date: "2 mai 2023",
       image: "/placeholder.svg?height=400&width=600",
     },
     {
       id: 2,
       slug: "nutrition-myths",
-      title: "5 Common Nutrition Myths Debunked",
-      excerpt: "Separating fact from fiction: nutrition experts weigh in on popular diet claims and misconceptions.",
+      title: "5 Mythes Courants sur la Nutrition Démystifiés",
+      excerpt: "Distinguer le vrai du faux : des experts en nutrition s'expriment sur les affirmations et idées reçues populaires.",
       category: "Nutrition",
-      readTime: "7 min read",
-      date: "April 18, 2023",
+      readTime: "7 min de lecture",
+      date: "18 avril 2023",
       image: "/placeholder.svg?height=400&width=600",
     },
     {
       id: 3,
       slug: "weight-loss-plateau",
-      title: "Breaking Through a Weight Loss Plateau",
-      excerpt: "Effective strategies to overcome stalled progress and continue your weight loss journey.",
+      title: "Surmonter un Palier de Perte de Poids",
+      excerpt: "Stratégies efficaces pour dépasser une stagnation et poursuivre votre parcours de perte de poids.",
       category: "Fitness",
-      readTime: "8 min read",
-      date: "April 5, 2023",
+      readTime: "8 min de lecture",
+      date: "5 avril 2023",
       image: "/placeholder.svg?height=400&width=600",
     },
     {
       id: 4,
       slug: "protein-importance",
-      title: "Why Protein is Essential for Muscle Building",
-      excerpt: "Understanding the role of protein in muscle development and recovery, and how to optimize your intake.",
+      title: "Pourquoi les Protéines Sont Essentielles pour la Construction Musculaire",
+      excerpt: "Comprendre le rôle des protéines dans le développement et la récupération musculaire, et comment optimiser votre apport.",
       category: "Nutrition",
-      readTime: "6 min read",
-      date: "March 22, 2023",
+      readTime: "6 min de lecture",
+      date: "22 mars 2023",
       image: "/placeholder.svg?height=400&width=600",
     },
     {
       id: 5,
       slug: "mindful-eating",
-      title: "The Art of Mindful Eating: Improving Your Relationship with Food",
-      excerpt: "How practicing mindfulness during meals can transform your eating habits and overall well-being.",
-      category: "Wellness",
-      readTime: "9 min read",
-      date: "March 10, 2023",
+      title: "L'Art de l'Alimentation Consciente : Améliorer Votre Relation avec la Nourriture",
+      excerpt: "Comment pratiquer la pleine conscience pendant les repas peut transformer vos habitudes alimentaires et votre bien-être général.",
+      category: "Bien-être",
+      readTime: "9 min de lecture",
+      date: "10 mars 2023",
       image: "/placeholder.svg?height=400&width=600",
     },
   ]
@@ -60,9 +60,9 @@ export default function BlogPage() {
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold mb-4">Fitnest.ma Blog</h1>
+        <h1 className="text-4xl font-bold mb-4">Blog Fitnest.ma</h1>
         <p className="text-gray-600 max-w-2xl mx-auto">
-          Expert advice on nutrition, fitness, and healthy living to help you achieve your wellness goals.
+          Conseils d'experts sur la nutrition, le fitness et la vie saine pour vous aider à atteindre vos objectifs de bien-être.
         </p>
       </div>
 
@@ -90,7 +90,7 @@ export default function BlogPage() {
             <div className="mt-auto">
               <Link href={`/blog/${blogPosts[0].slug}`}>
                 <Button className="bg-fitnest-green hover:bg-fitnest-green/90 text-white w-full md:w-auto">
-                  Read Article
+                  Lire l'Article
                 </Button>
               </Link>
             </div>
@@ -130,7 +130,7 @@ export default function BlogPage() {
                     variant="outline"
                     className="border-fitnest-green text-fitnest-green hover:bg-fitnest-green hover:text-white"
                   >
-                    Read More
+                    Lire Plus
                   </Button>
                 </Link>
               </div>

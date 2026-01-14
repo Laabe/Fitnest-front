@@ -37,15 +37,15 @@ export function MobileNav() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/meal-plans", label: "Meal Plans" },
-    { href: "/meals", label: "Meals" },
+    { href: "/meals", label: "Recettes" },
     { href: "/express-shop", label: "Express Shop" },
-    { href: "/how-it-works", label: "How It Works" },
+    { href: "/how-it-works", label: "Comment ça marche" },
     { href: "/blog", label: "Blog" },
   ]
 
   // Add Order link if user is logged in
   if (user) {
-    navItems.push({ href: "/order", label: "Orders" })
+    navItems.push({ href: "/order", label: "Commandes" })
   }
 
   return (
@@ -87,23 +87,23 @@ export function MobileNav() {
                 <>
                   <Link href="/login" onClick={closeMenu}>
                     <Button variant="outline" className="w-full border-fitnest-green text-fitnest-green">
-                      Log In
+                      Connexion
                     </Button>
                   </Link>
                   <Link href="/register" onClick={closeMenu}>
-                    <Button className="w-full bg-fitnest-green hover:bg-fitnest-green/90 text-white">Sign Up</Button>
+                    <Button className="w-full bg-fitnest-green hover:bg-fitnest-green/90 text-white">S'inscrire</Button>
                   </Link>
                 </>
               ) : user ? (
                 <>
                   <Link href="/dashboard" onClick={closeMenu}>
                     <Button variant="outline" className="w-full border-fitnest-green text-fitnest-green">
-                      Dashboard
+                      Tableau de Bord
                     </Button>
                   </Link>
                   <Link href="/logout" onClick={closeMenu}>
                     <Button variant="ghost" className="w-full text-gray-600">
-                      Log Out
+                      Déconnexion
                     </Button>
                   </Link>
                 </>

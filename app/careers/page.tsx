@@ -2,27 +2,26 @@ import type { Metadata } from "next"
 import Image from "next/image"
 
 export const metadata: Metadata = {
-  title: "Careers | Fitnest",
+  title: "Carrières | Fitnest",
   description:
-    "Join the Fitnest team and help us revolutionize healthy eating in Morocco. Explore current job openings and career opportunities.",
+    "Rejoignez l'équipe Fitnest et aidez-nous à révolutionner l'alimentation saine au Maroc. Découvrez nos offres d'emploi et opportunités de carrière actuelles.",
 }
 
 export default function CareersPage() {
   return (
     <main className="container mx-auto px-4 py-12">
       <section className="mb-16">
-        <h1 className="text-4xl font-bold mb-6 text-center">Join Our Team</h1>
+        <h1 className="text-4xl font-bold mb-6 text-center">Rejoignez Notre Équipe</h1>
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-lg mb-6">
-            At Fitnest, we're on a mission to revolutionize healthy eating in Morocco. We're looking for passionate,
-            talented individuals to join our growing team.
+            Chez Fitnest, notre mission est de révolutionner l'alimentation saine au Maroc. Nous recherchons des personnes passionnées et talentueuses pour rejoindre notre équipe en pleine croissance.
           </p>
         </div>
       </section>
 
       <section className="mb-16 bg-gray-50 py-12 rounded-lg">
         <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-8 text-center">Why Work With Us</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center">Pourquoi Travailler Avec Nous</h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative h-80 rounded-lg overflow-hidden">
               <Image src="/placeholder.svg?key=6lowv" alt="Fitnest team" fill className="object-cover" />
@@ -40,8 +39,8 @@ export default function CareersPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-semibold">Meaningful Work</h3>
-                    <p>Be part of a mission to improve health and wellness across Morocco through better nutrition.</p>
+                    <h3 className="font-semibold">Travail Significatif</h3>
+                    <p>Faites partie d'une mission visant à améliorer la santé et le bien-être à travers le Maroc grâce à une meilleure nutrition.</p>
                   </div>
                 </li>
                 <li className="flex items-start">
@@ -55,10 +54,9 @@ export default function CareersPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-semibold">Growth Opportunities</h3>
+                    <h3 className="font-semibold">Opportunités de Croissance</h3>
                     <p>
-                      As a growing startup, we offer abundant opportunities for professional development and career
-                      advancement.
+                      En tant que startup en croissance, nous offrons de nombreuses opportunités de développement professionnel et d'avancement de carrière.
                     </p>
                   </div>
                 </li>
@@ -73,10 +71,9 @@ export default function CareersPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-semibold">Collaborative Culture</h3>
+                    <h3 className="font-semibold">Culture Collaborative</h3>
                     <p>
-                      Work in a supportive environment where your ideas are valued and your contributions make a
-                      difference.
+                      Travaillez dans un environnement bienveillant où vos idées sont valorisées et vos contributions font la différence.
                     </p>
                   </div>
                 </li>
@@ -91,8 +88,8 @@ export default function CareersPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-semibold">Competitive Benefits</h3>
-                    <p>Enjoy competitive salaries, health benefits, and employee meal discounts.</p>
+                    <h3 className="font-semibold">Avantages Compétitifs</h3>
+                    <p>Profitez de salaires compétitifs, d'avantages santé et de réductions sur les repas pour les employés.</p>
                   </div>
                 </li>
               </ul>
@@ -102,86 +99,84 @@ export default function CareersPage() {
       </section>
 
       <section className="mb-16">
-        <h2 className="text-3xl font-bold mb-8 text-center">Current Openings</h2>
+        <h2 className="text-3xl font-bold mb-8 text-center">Postes Actuels</h2>
         <div className="max-w-5xl mx-auto grid gap-6">
           <div className="bg-white p-6 rounded-lg shadow-md">
-            <h3 className="text-xl font-semibold mb-2">Nutritionist</h3>
-            <p className="text-green-600 mb-4">Full-time | Casablanca</p>
+            <h3 className="text-xl font-semibold mb-2">Nutritionniste</h3>
+            <p className="text-green-600 mb-4">Temps Plein | Casablanca</p>
             <p className="mb-4">
-              We're looking for a qualified nutritionist to join our team and help develop balanced, healthy meal plans
-              for our customers.
+              Nous recherchons un nutritionniste qualifié pour rejoindre notre équipe et aider à développer des plans de repas équilibrés et sains pour nos clients.
             </p>
             <div className="mb-4">
-              <h4 className="font-semibold mb-2">Requirements:</h4>
+              <h4 className="font-semibold mb-2">Exigences :</h4>
               <ul className="list-disc pl-5 space-y-1">
-                <li>Bachelor's degree in Nutrition, Dietetics, or related field</li>
-                <li>Minimum 2 years of experience in meal planning</li>
-                <li>Knowledge of various dietary needs and restrictions</li>
-                <li>Excellent communication skills</li>
-                <li>Fluency in Arabic and French, English is a plus</li>
+                <li>Licence en nutrition, diététique ou domaine connexe</li>
+                <li>Minimum 2 ans d'expérience en planification de repas</li>
+                <li>Connaissance des divers besoins et restrictions alimentaires</li>
+                <li>Excellentes compétences en communication</li>
+                <li>Maîtrise de l'arabe et du français, l'anglais est un plus</li>
               </ul>
             </div>
             <button className="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded transition duration-300">
-              Apply Now
+              Postuler Maintenant
             </button>
           </div>
 
           <div className="bg-white p-6 rounded-lg shadow-md">
             <h3 className="text-xl font-semibold mb-2">Chef</h3>
-            <p className="text-green-600 mb-4">Full-time | Casablanca</p>
+            <p className="text-green-600 mb-4">Temps Plein | Casablanca</p>
             <p className="mb-4">
-              We're seeking a talented chef with experience in preparing healthy, nutritious meals at scale.
+              Nous recherchons un chef talentueux avec une expérience dans la préparation de repas sains et nutritifs à grande échelle.
             </p>
             <div className="mb-4">
-              <h4 className="font-semibold mb-2">Requirements:</h4>
+              <h4 className="font-semibold mb-2">Exigences :</h4>
               <ul className="list-disc pl-5 space-y-1">
-                <li>Culinary degree or equivalent experience</li>
-                <li>Minimum 3 years of experience in a professional kitchen</li>
-                <li>Knowledge of various cuisines and dietary requirements</li>
-                <li>Experience with meal prep and batch cooking</li>
-                <li>Strong organizational and time management skills</li>
+                <li>Diplôme culinaire ou expérience équivalente</li>
+                <li>Minimum 3 ans d'expérience dans une cuisine professionnelle</li>
+                <li>Connaissance de diverses cuisines et exigences alimentaires</li>
+                <li>Expérience en préparation de repas et cuisson en lots</li>
+                <li>Solides compétences organisationnelles et gestion du temps</li>
               </ul>
             </div>
             <button className="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded transition duration-300">
-              Apply Now
+              Postuler Maintenant
             </button>
           </div>
 
           <div className="bg-white p-6 rounded-lg shadow-md">
-            <h3 className="text-xl font-semibold mb-2">Delivery Driver</h3>
-            <p className="text-green-600 mb-4">Full-time & Part-time | Casablanca, Rabat</p>
+            <h3 className="text-xl font-semibold mb-2">Chauffeur Livreur</h3>
+            <p className="text-green-600 mb-4">Temps Plein & Temps Partiel | Casablanca, Rabat</p>
             <p className="mb-4">
-              Join our logistics team to ensure our customers receive their meals fresh and on time.
+              Rejoignez notre équipe logistique pour garantir que nos clients reçoivent leurs repas frais et à temps.
             </p>
             <div className="mb-4">
-              <h4 className="font-semibold mb-2">Requirements:</h4>
+              <h4 className="font-semibold mb-2">Exigences :</h4>
               <ul className="list-disc pl-5 space-y-1">
-                <li>Valid driver's license</li>
-                <li>Reliable transportation</li>
-                <li>Knowledge of local streets and routes</li>
-                <li>Customer service orientation</li>
-                <li>Ability to work flexible hours</li>
+                <li>Permis de conduire valide</li>
+                <li>Véhicule fiable</li>
+                <li>Connaissance des rues et itinéraires locaux</li>
+                <li>Orientation service client</li>
+                <li>Capacité à travailler avec des horaires flexibles</li>
               </ul>
             </div>
             <button className="bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded transition duration-300">
-              Apply Now
+              Postuler Maintenant
             </button>
           </div>
         </div>
       </section>
 
       <section>
-        <h2 className="text-3xl font-bold mb-8 text-center">Don't See a Fit?</h2>
+        <h2 className="text-3xl font-bold mb-8 text-center">Vous Ne Trouvez Pas de Poste Adapté ?</h2>
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-lg mb-6">
-            We're always looking for talented individuals to join our team. If you don't see a position that matches
-            your skills but believe you can contribute to our mission, we'd love to hear from you.
+            Nous sommes toujours à la recherche de personnes talentueuses pour rejoindre notre équipe. Si vous ne voyez pas de poste correspondant à vos compétences mais pensez pouvoir contribuer à notre mission, nous aimerions avoir de vos nouvelles.
           </p>
           <a
             href="/contact"
             className="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-300"
           >
-            Send Us Your Resume
+            Envoyez-nous Votre CV
           </a>
         </div>
       </section>
