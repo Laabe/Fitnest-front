@@ -1,159 +1,146 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Fitnest",
-  description: "Learn about how Fitnest collects, uses, and protects your personal information.",
+  title: "Politique de Confidentialité | Fitnest",
+  description: "Découvrez comment Fitnest collecte, utilise et protège vos informations personnelles.",
 }
 
 export default function PrivacyPage() {
   return (
     <main className="container mx-auto px-4 py-12">
-      <h1 className="text-4xl font-bold mb-6 text-center">Privacy Policy</h1>
+      <h1 className="text-4xl font-bold mb-6 text-center">Politique de Confidentialité</h1>
 
       <div className="max-w-4xl mx-auto prose prose-lg">
-        <p className="text-gray-500 mb-8 text-center">Last updated: May 6, 2023</p>
+        <p className="text-gray-500 mb-8 text-center">Dernière mise à jour : 6 mai 2023</p>
 
         <section className="mb-8">
           <h2>1. Introduction</h2>
           <p>
-            At Fitnest, we respect your privacy and are committed to protecting your personal data. This Privacy Policy
-            explains how we collect, use, disclose, and safeguard your information when you visit our website, use our
-            mobile application, or use our meal delivery services.
+            Chez Fitnest, nous respectons votre vie privée et nous nous engageons à protéger vos données personnelles. Cette Politique de Confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous visitez notre site web, utilisez notre application mobile ou utilisez nos services de livraison de repas.
           </p>
           <p>
-            Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please
-            do not access our services.
+            Veuillez lire attentivement cette Politique de Confidentialité. Si vous n'acceptez pas les termes de cette Politique de Confidentialité, veuillez ne pas accéder à nos services.
           </p>
         </section>
 
         <section className="mb-8">
-          <h2>2. Information We Collect</h2>
-          <p>We collect several types of information from and about users of our services, including:</p>
-          <h3>2.1 Personal Information</h3>
+          <h2>2. Informations que Nous Collectons</h2>
+          <p>Nous collectons plusieurs types d'informations auprès des utilisateurs de nos services, notamment :</p>
+          <h3>2.1 Informations Personnelles</h3>
           <p>
-            Personal information is data that can be used to identify you directly or indirectly. We may collect the
-            following personal information:
+            Les informations personnelles sont des données qui peuvent être utilisées pour vous identifier directement ou indirectement. Nous pouvons collecter les informations personnelles suivantes :
           </p>
           <ul>
-            <li>Contact information (such as name, email address, phone number, and delivery address)</li>
-            <li>Account credentials (such as username and password)</li>
-            <li>Payment information (such as credit card details, billing address)</li>
-            <li>Dietary preferences and restrictions</li>
-            <li>Health and fitness goals</li>
-            <li>Order history and preferences</li>
+            <li>Informations de contact (telles que nom, adresse e-mail, numéro de téléphone et adresse de livraison)</li>
+            <li>Identifiants de compte (tels que nom d'utilisateur et mot de passe)</li>
+            <li>Informations de paiement (telles que détails de carte de crédit, adresse de facturation)</li>
+            <li>Préférences et restrictions alimentaires</li>
+            <li>Objectifs de santé et de fitness</li>
+            <li>Historique de commandes et préférences</li>
           </ul>
 
-          <h3>2.2 Non-Personal Information</h3>
-          <p>We also collect non-personal information that does not directly identify you, including:</p>
+          <h3>2.2 Informations Non Personnelles</h3>
+          <p>Nous collectons également des informations non personnelles qui ne vous identifient pas directement, notamment :</p>
           <ul>
-            <li>Device information (such as IP address, browser type, device type)</li>
-            <li>Usage data (such as pages visited, time spent on pages, links clicked)</li>
-            <li>Location data (with your consent)</li>
-            <li>Cookies and similar tracking technologies</li>
+            <li>Informations sur l'appareil (telles que adresse IP, type de navigateur, type d'appareil)</li>
+            <li>Données d'utilisation (telles que pages visitées, temps passé sur les pages, liens cliqués)</li>
+            <li>Données de localisation (avec votre consentement)</li>
+            <li>Cookies et technologies de suivi similaires</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2>3. How We Collect Information</h2>
-          <p>We collect information through various methods, including:</p>
+          <h2>3. Comment Nous Collectons les Informations</h2>
+          <p>Nous collectons des informations par diverses méthodes, notamment :</p>
           <ul>
-            <li>Direct interactions (when you create an account, place an order, or contact us)</li>
-            <li>Automated technologies (cookies, server logs, and other tracking technologies)</li>
+            <li>Interactions directes (lorsque vous créez un compte, passez une commande ou nous contactez)</li>
+            <li>Technologies automatisées (cookies, journaux de serveur et autres technologies de suivi)</li>
             <li>
-              Third-party sources (payment processors, social media platforms if you choose to link your accounts)
+              Sources tierces (processeurs de paiement, plateformes de médias sociaux si vous choisissez de lier vos comptes)
             </li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2>4. How We Use Your Information</h2>
-          <p>We use the information we collect for various purposes, including:</p>
+          <h2>4. Comment Nous Utilisons Vos Informations</h2>
+          <p>Nous utilisons les informations que nous collectons à diverses fins, notamment :</p>
           <ul>
-            <li>To provide and maintain our services</li>
-            <li>To process and fulfill your orders</li>
-            <li>To manage your account and subscription</li>
-            <li>To personalize your experience and offer tailored meal recommendations</li>
-            <li>To communicate with you about your orders, account, or customer service inquiries</li>
-            <li>To send you marketing communications (with your consent)</li>
-            <li>To improve our website, products, and services</li>
-            <li>To protect our rights, property, or safety</li>
-            <li>To comply with legal obligations</li>
+            <li>Pour fournir et maintenir nos services</li>
+            <li>Pour traiter et exécuter vos commandes</li>
+            <li>Pour gérer votre compte et votre abonnement</li>
+            <li>Pour personnaliser votre expérience et offrir des recommandations de repas sur mesure</li>
+            <li>Pour communiquer avec vous au sujet de vos commandes, de votre compte ou des demandes de service client</li>
+            <li>Pour vous envoyer des communications marketing (avec votre consentement)</li>
+            <li>Pour améliorer notre site web, nos produits et nos services</li>
+            <li>Pour protéger nos droits, notre propriété ou notre sécurité</li>
+            <li>Pour nous conformer aux obligations légales</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2>5. Disclosure of Your Information</h2>
-          <p>We may share your personal information with:</p>
+          <h2>5. Divulgation de Vos Informations</h2>
+          <p>Nous pouvons partager vos informations personnelles avec :</p>
           <ul>
-            <li>Service providers (such as payment processors, delivery partners, and IT service providers)</li>
-            <li>Business partners (with your consent)</li>
-            <li>Legal authorities (when required by law or to protect our rights)</li>
-            <li>In the event of a merger, acquisition, or asset sale (in which case we will notify you)</li>
+            <li>Prestataires de services (tels que processeurs de paiement, partenaires de livraison et fournisseurs de services informatiques)</li>
+            <li>Partenaires commerciaux (avec votre consentement)</li>
+            <li>Autorités légales (lorsque requis par la loi ou pour protéger nos droits)</li>
+            <li>En cas de fusion, acquisition ou vente d'actifs (auquel cas nous vous en informerons)</li>
           </ul>
-          <p>We do not sell your personal information to third parties.</p>
+          <p>Nous ne vendons pas vos informations personnelles à des tiers.</p>
         </section>
 
         <section className="mb-8">
-          <h2>6. Data Security</h2>
+          <h2>6. Sécurité des Données</h2>
           <p>
-            We implement appropriate security measures to protect your personal information from unauthorized access,
-            alteration, disclosure, or destruction. However, no method of transmission over the Internet or electronic
-            storage is 100% secure, and we cannot guarantee absolute security.
+            Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos informations personnelles contre l'accès, la modification, la divulgation ou la destruction non autorisés. Cependant, aucune méthode de transmission sur Internet ou de stockage électronique n'est sécurisée à 100 %, et nous ne pouvons garantir une sécurité absolue.
           </p>
-          <p>We encourage you to use a strong password and to keep your account information confidential.</p>
+          <p>Nous vous encourageons à utiliser un mot de passe fort et à garder les informations de votre compte confidentielles.</p>
         </section>
 
         <section className="mb-8">
-          <h2>7. Your Rights</h2>
-          <p>Depending on your location, you may have certain rights regarding your personal information, including:</p>
+          <h2>7. Vos Droits</h2>
+          <p>Selon votre localisation, vous pouvez avoir certains droits concernant vos informations personnelles, notamment :</p>
           <ul>
-            <li>The right to access your personal information</li>
-            <li>The right to correct inaccurate or incomplete information</li>
-            <li>The right to delete your personal information</li>
-            <li>The right to restrict or object to processing</li>
-            <li>The right to data portability</li>
-            <li>The right to withdraw consent</li>
+            <li>Le droit d'accéder à vos informations personnelles</li>
+            <li>Le droit de corriger les informations inexactes ou incomplètes</li>
+            <li>Le droit de supprimer vos informations personnelles</li>
+            <li>Le droit de restreindre ou de s'opposer au traitement</li>
+            <li>Le droit à la portabilité des données</li>
+            <li>Le droit de retirer votre consentement</li>
           </ul>
-          <p>To exercise these rights, please contact us using the information provided in the "Contact Us" section.</p>
+          <p>Pour exercer ces droits, veuillez nous contacter en utilisant les informations fournies dans la section "Nous Contacter".</p>
         </section>
 
         <section className="mb-8">
-          <h2>8. Cookies and Tracking Technologies</h2>
+          <h2>8. Cookies et Technologies de Suivi</h2>
           <p>
-            We use cookies and similar tracking technologies to collect information about your browsing activities and
-            to remember your preferences. You can instruct your browser to refuse all cookies or to indicate when a
-            cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our
-            Service.
+            Nous utilisons des cookies et des technologies de suivi similaires pour collecter des informations sur vos activités de navigation et pour mémoriser vos préférences. Vous pouvez configurer votre navigateur pour refuser tous les cookies ou pour indiquer quand un cookie est envoyé. Cependant, si vous n'acceptez pas les cookies, vous ne pourrez peut-être pas utiliser certaines parties de notre Service.
           </p>
         </section>
 
         <section className="mb-8">
-          <h2>9. Children's Privacy</h2>
+          <h2>9. Confidentialité des Enfants</h2>
           <p>
-            Our Service is not intended for individuals under the age of 18. We do not knowingly collect personal
-            information from children under 18. If you are a parent or guardian and you are aware that your child has
-            provided us with personal information, please contact us so that we can take necessary actions.
+            Notre Service n'est pas destiné aux personnes de moins de 18 ans. Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants de moins de 18 ans. Si vous êtes un parent ou un tuteur et que vous savez que votre enfant nous a fourni des informations personnelles, veuillez nous contacter afin que nous puissions prendre les mesures nécessaires.
           </p>
         </section>
 
         <section className="mb-8">
-          <h2>10. Changes to This Privacy Policy</h2>
+          <h2>10. Modifications de Cette Politique de Confidentialité</h2>
           <p>
-            We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new
-            Privacy Policy on this page and updating the "Last updated" date. You are advised to review this Privacy
-            Policy periodically for any changes.
+            Nous pouvons mettre à jour notre Politique de Confidentialité de temps en temps. Nous vous informerons de tout changement en publiant la nouvelle Politique de Confidentialité sur cette page et en mettant à jour la date de "Dernière mise à jour". Il vous est conseillé de consulter périodiquement cette Politique de Confidentialité pour tout changement.
           </p>
         </section>
 
         <section className="mb-8">
-          <h2>11. Contact Us</h2>
-          <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+          <h2>11. Nous Contacter</h2>
+          <p>Si vous avez des questions concernant cette Politique de Confidentialité, veuillez nous contacter à :</p>
           <p>
-            Email: contact@fitnest.ma
+            Email : contact@fitnest.ma
             <br />
-            Phone: +212 522 123 456
+            Téléphone : +212 522 123 456
             <br />
-            Address: 123 Nutrition St, Casablanca, Morocco
+            Adresse : 123 Nutrition St, Casablanca, Maroc
           </p>
         </section>
       </div>

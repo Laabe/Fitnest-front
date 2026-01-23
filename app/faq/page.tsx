@@ -2,59 +2,59 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: "FAQ - Fitnest.ma",
-  description: "Frequently asked questions about Fitnest.ma meal delivery service",
+  description: "Questions fréquemment posées sur le service de livraison de repas Fitnest.ma",
 }
 
 export default function FAQPage() {
   const faqs = [
     {
-      question: "How does meal delivery work?",
+      question: "Comment fonctionne la livraison de repas ?",
       answer:
-        "We prepare fresh, healthy meals and deliver them to your doorstep according to your chosen schedule. You can customize your meal plan based on your dietary preferences and fitness goals.",
+        "Nous préparons des repas frais et sains et les livrons à votre porte selon le calendrier que vous avez choisi. Vous pouvez personnaliser votre meal plan en fonction de vos préférences alimentaires et de vos objectifs fitness.",
     },
     {
-      question: "What areas do you deliver to?",
+      question: "Dans quelles zones livrez-vous ?",
       answer:
-        "We currently deliver throughout Morocco, including major cities like Casablanca, Rabat, Marrakech, and Fez. Delivery times may vary by location.",
+        "Nous livrons actuellement dans tout le Maroc, y compris les grandes villes comme Casablanca, Rabat, Marrakech et Fès. Les délais de livraison peuvent varier selon l'emplacement.",
     },
     {
-      question: "Can I customize my meals?",
+      question: "Puis-je personnaliser mes repas ?",
       answer:
-        "Yes! You can choose from various meal plans including weight loss, muscle gain, keto, and balanced nutrition. You can also specify dietary restrictions and preferences.",
+        "Oui ! Vous pouvez choisir parmi différents meal plans, y compris perte de poids, prise de masse, keto et nutrition équilibrée. Vous pouvez également spécifier vos restrictions et préférences alimentaires.",
     },
     {
-      question: "How fresh are the meals?",
+      question: "Les repas sont-ils frais ?",
       answer:
-        "All meals are prepared fresh daily using high-quality ingredients. We use proper packaging to maintain freshness during delivery.",
+        "Tous les repas sont préparés frais quotidiennement avec des ingrédients de haute qualité. Nous utilisons un emballage approprié pour maintenir la fraîcheur pendant la livraison.",
     },
     {
-      question: "Can I pause or cancel my subscription?",
+      question: "Puis-je suspendre ou annuler mon abonnement ?",
       answer:
-        "Yes, you can pause or cancel your subscription at any time through your dashboard. Changes take effect from the next delivery cycle.",
+        "Oui, vous pouvez suspendre ou annuler votre abonnement à tout moment via votre tableau de bord. Les modifications prennent effet à partir du prochain cycle de livraison.",
     },
     {
-      question: "What payment methods do you accept?",
+      question: "Quels modes de paiement acceptez-vous ?",
       answer:
-        "Currently, we accept cash on delivery. We're working on adding credit card and mobile payment options soon.",
+        "Actuellement, nous acceptons le paiement en espèces à la livraison. Nous travaillons à l'ajout d'options de paiement par carte de crédit et mobile prochainement.",
     },
     {
-      question: "What if I'm not satisfied with my meal?",
+      question: "Que faire si je ne suis pas satisfait de mon repas ?",
       answer:
-        "Customer satisfaction is our priority. If you're not happy with any meal, please contact our support team and we'll make it right.",
+        "La satisfaction client est notre priorité. Si vous n'êtes pas satisfait d'un repas, veuillez contacter notre équipe de support et nous arrangerons cela.",
     },
     {
-      question: "How do I track my order?",
+      question: "Comment puis-je suivre ma commande ?",
       answer:
-        "You can track your orders through your dashboard. You'll also receive email notifications about order status updates.",
+        "Vous pouvez suivre vos commandes via votre tableau de bord. Vous recevrez également des notifications par email concernant les mises à jour du statut de votre commande.",
     },
   ]
 
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="max-w-4xl mx-auto">
-        <h1 className="text-4xl font-bold text-center mb-4">Frequently Asked Questions</h1>
+        <h1 className="text-4xl font-bold text-center mb-4">Questions Fréquemment Posées</h1>
         <p className="text-gray-600 text-center mb-12">
-          Find answers to common questions about our meal delivery service
+          Trouvez des réponses aux questions courantes sur notre service de livraison de repas
         </p>
 
         <div className="space-y-8">
@@ -67,13 +67,13 @@ export default function FAQPage() {
         </div>
 
         <div className="mt-12 text-center">
-          <h2 className="text-2xl font-semibold mb-4">Still have questions?</h2>
-          <p className="text-gray-600 mb-6">Can't find what you're looking for? Our support team is here to help.</p>
+          <h2 className="text-2xl font-semibold mb-4">Vous avez encore des questions ?</h2>
+          <p className="text-gray-600 mb-6">Vous ne trouvez pas ce que vous cherchez ? Notre équipe de support est là pour vous aider.</p>
           <a
             href="/contact"
             className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors"
           >
-            Contact Support
+            Contacter le Support
           </a>
         </div>
       </div>

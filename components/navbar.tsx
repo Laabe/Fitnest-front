@@ -24,10 +24,8 @@ export default function Navbar() {
 
   const routes = [
     { href: "/meal-plans", label: "Meal Plans" },
-    { href: "/meals", label: "Meals" },
+    { href: "/meals", label: "Menu" },
     { href: "/express-shop", label: "Express Shop" },
-    { href: "/about", label: "About" },
-    { href: "/contact", label: "Contact" },
   ]
 
   const isActive = (path: string) => {
@@ -91,12 +89,12 @@ export default function Navbar() {
             href="/order"
             className="hidden lg:block"
           >
-            <Button 
+              <Button 
               className="bg-gradient-to-r from-fitnest-orange to-orange-500 hover:from-orange-500 hover:to-fitnest-orange text-white font-bold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105 rounded-xl group"
               size="default"
             >
               <ShoppingBag className="mr-2 h-4 w-4 group-hover:rotate-12 transition-transform" />
-              <span>Order Now</span>
+              <span>S'abonner</span>
             </Button>
           </Link>
 
@@ -157,7 +155,7 @@ export default function Navbar() {
                         className="w-full bg-gradient-to-r from-fitnest-orange to-orange-500 hover:from-orange-500 hover:to-fitnest-orange text-white font-bold shadow-lg py-6 text-base rounded-xl group"
                       >
                         <ShoppingBag className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform" />
-                        <span>Order Now</span>
+                        <span>S'abonner</span>
                       </Button>
                     </Link>
                   </div>

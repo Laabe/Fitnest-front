@@ -130,11 +130,11 @@ function MealPlanCard({ plan }: { plan: MealPlan }) {
         {plan.price && (
           <div className="mb-5 p-4 bg-gradient-to-br from-fitnest-green/5 to-fitnest-orange/5 rounded-2xl border border-fitnest-green/10">
             <div className="flex items-baseline justify-center gap-1">
-              <span className="text-sm text-gray-600 font-medium">From</span>
+              <span className="text-sm text-gray-600 font-medium">À partir de</span>
               <span className="text-3xl font-bold bg-gradient-to-r from-fitnest-green to-fitnest-orange bg-clip-text text-transparent">
                 {plan.price}
               </span>
-              <span className="text-sm text-gray-600 font-medium">MAD/week</span>
+              <span className="text-sm text-gray-600 font-medium">MAD/semaine</span>
             </div>
           </div>
         )}
@@ -146,7 +146,7 @@ function MealPlanCard({ plan }: { plan: MealPlan }) {
               <div className="bg-fitnest-green/10 rounded-lg p-1.5">
                 <Sparkles className="h-3.5 w-3.5 text-fitnest-green" />
               </div>
-              Key Features
+              Caractéristiques
             </h4>
             <ul className="space-y-2.5">
               {plan.features.slice(0, 4).map((feature, index) => (
@@ -163,7 +163,7 @@ function MealPlanCard({ plan }: { plan: MealPlan }) {
               ))}
               {plan.features.length > 4 && (
                 <li className="text-xs text-gray-500 pl-6 font-semibold">
-                  +{plan.features.length - 4} more features
+                  +{plan.features.length - 4} autres caractéristiques
                 </li>
               )}
             </ul>
@@ -177,7 +177,7 @@ function MealPlanCard({ plan }: { plan: MealPlan }) {
             className="w-full bg-gradient-to-r from-fitnest-green to-fitnest-green/90 hover:from-fitnest-green/90 hover:to-fitnest-green text-white group/btn transition-all duration-300 shadow-lg hover:shadow-xl rounded-xl font-bold"
             size="lg"
           >
-            <span>View Details</span>
+            <span>Description</span>
             <ChevronRight className="ml-2 h-5 w-5 transition-transform group-hover/btn:translate-x-1" />
           </Button>
         </Link>
@@ -196,16 +196,16 @@ async function MealPlansGrid() {
         <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-fitnest-green/10 to-fitnest-orange/10 mb-6">
           <Sparkles className="h-10 w-10 text-fitnest-green" />
         </div>
-        <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">No meal plans available</h3>
+        <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Aucun meal plan disponible</h3>
         <p className="text-gray-600 mb-8 max-w-md mx-auto text-base md:text-lg leading-relaxed font-medium">
-          We're currently updating our meal plans. Check back soon or contact us for more information.
+          Nous mettons actuellement à jour nos meal plans. Revenez bientôt ou contactez-nous pour plus d'informations.
         </p>
         <Link href="/order">
           <Button 
             size="lg" 
             className="bg-gradient-to-r from-fitnest-green to-fitnest-green/90 hover:from-fitnest-green/90 hover:to-fitnest-green text-white px-8 py-6 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 group"
           >
-            <span>Contact Us</span>
+            <span>Nous Contacter</span>
             <ChevronRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
           </Button>
         </Link>
@@ -230,17 +230,16 @@ export default function MealPlansPage() {
         <div className="text-center max-w-4xl mx-auto mb-12 md:mb-16">
           <div className="inline-flex items-center gap-2 bg-fitnest-green/10 rounded-full px-4 py-2 mb-6">
             <Sparkles className="h-4 w-4 text-fitnest-green" />
-            <span className="text-sm font-semibold text-fitnest-green">Our Plans</span>
+            <span className="text-sm font-semibold text-fitnest-green">Nos Meal Plans</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 text-gray-900">
-            Meal Plans Tailored to{" "}
+            Meal Plans Personnalisés selon{" "}
             <span className="bg-gradient-to-r from-fitnest-green to-fitnest-orange bg-clip-text text-transparent">
-              Your Goals
+              vos objectifs
             </span>
           </h1>
           <p className="text-base md:text-xl text-gray-600 leading-relaxed max-w-2xl mx-auto font-medium">
-            Our chef-prepared meals are designed to help you reach your health and fitness goals with delicious,
-            nutritionally balanced options for every lifestyle.
+            Des repas préparés par nos chefs pour vous accompagner vers vos objectifs santé et fitness, alliant plaisir, équilibre nutritionnel et adaptabilité à votre mode de vie.
           </p>
         </div>
 
@@ -259,20 +258,20 @@ export default function MealPlansPage() {
               <Sparkles className="h-8 w-8 text-fitnest-green" />
             </div>
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-gray-900">
-              Ready to Start Your{" "}
+              Prêt pour une{" "}
               <span className="bg-gradient-to-r from-fitnest-green to-fitnest-orange bg-clip-text text-transparent">
-                Healthy Journey?
+                vie plus saine ?
               </span>
             </h2>
             <p className="text-gray-600 mb-8 text-base md:text-lg leading-relaxed max-w-2xl mx-auto font-medium">
-              Choose your plan, customize your meals, and enjoy delicious, nutritious food delivered fresh to your door.
+              Sélectionnez votre formule, personnalisez vos repas et savourez une cuisine saine et gourmande, livrée fraîchement à votre porte.
             </p>
             <Link href="/order">
               <Button 
                 size="lg" 
                 className="bg-gradient-to-r from-fitnest-orange to-orange-500 hover:from-orange-500 hover:to-fitnest-orange text-white px-10 py-7 text-base md:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 rounded-xl font-bold group"
               >
-                <span>Order Your Meals Now</span>
+                <span>Commander Maintenant</span>
                 <ChevronRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
               </Button>
             </Link>
